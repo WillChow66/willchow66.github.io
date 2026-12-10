@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Zhou;Xiaolin;;;
+FN:Xiaolin (Will) Zhou
+NICKNAME:Will
+ORG:Arizona State University;GLAD Lab
+TITLE:PhD Student\, Computer Information Systems
+EMAIL;TYPE=INTERNET,WORK:xzhou226@asu.edu
+URL;TYPE=Homepage:https://willchow66.github.io/
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/xiaolin-zhou-8484752ab/
+URL;TYPE=Scholar:https://scholar.google.com/citations?user=4o53AK4AAAAJ
+NOTE:Met at NeurIPS 2026. LLM agents\, RL\, reliable AI. Seeking Summer 2027 research internships.
+END:VCARD
