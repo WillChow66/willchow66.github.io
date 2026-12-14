@@ -12,3 +12,23 @@ section{margin:0 0 27px}.section-title{margin:0 0 18px;padding:0 0 7px;border-bo
 .visitor-map{position:relative;width:min(300px,100%);margin:24px auto 28px;background:#fff;text-align:center;color:#8a8f98;font-size:1rem;line-height:1.5}.visitor-map[hidden],.visitor-map canvas[hidden]{display:none}.visitor-map canvas{display:block;width:100%;height:auto;aspect-ratio:360/145;touch-action:pan-y;cursor:default}.visitor-map canvas:focus-visible{outline:2px solid var(--link);outline-offset:4px}.visitor-map-caption{margin:10px 0 4px;font-size:1rem;font-weight:400}@media print{.visitor-map{display:none}}
 .visitor-map-tooltip{position:absolute;z-index:20;max-width:min(280px,100%);padding:6px 10px;border-radius:4px;background:rgba(35,35,35,.94);color:#fff;font-size:.875rem;line-height:1.4;text-align:center;pointer-events:none;box-shadow:0 2px 6px #0002}.visitor-map-tooltip[hidden]{display:none}
 @media print{body{font-size:10pt}.layout{display:block;padding:0}.profile{position:static;min-height:0;padding:0 0 18px}.profile-nav,.social-links,footer{display:none}.profile-photo{width:100px;height:100px}.section-title{font-size:17pt;margin-top:15px}.publication,.cv-row{break-inside:avoid}.publication{grid-template-columns:120px minmax(0,1fr)}a{color:inherit}}
+
+/* Keep short blocks balanced as the available line width changes. */
+.about p, .publication h3, .authors, .venue, .paper-description,
+.cv-row h3, .cv-row p, .service p {
+  text-wrap: pretty;
+  text-wrap: balance;
+}
+@media (min-width: 992px) {
+  .profile-nav {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 5px 16px;
+  }
+}
+@media (max-width: 359px) {
+  .profile-nav {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+  }
+}
